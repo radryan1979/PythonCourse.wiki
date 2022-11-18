@@ -1,4 +1,12 @@
 # Content
 
-[A Page](1-lang)
+## Getting Started
 [BASH Basics](bash-terminal)
+
+## Python Basics
+
+
+## Advanced Python
+
+
+## Data Handling with Python
