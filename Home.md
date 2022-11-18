@@ -4,6 +4,7 @@ Suggested text/code editor that does it all, VSCode. Free, large community build
 
 ## Getting Setup
 
+[Install VS Code](Content/vs-code.md)
 [Install VS Code](Content/vs-code.md)<br>
 [The Basics of BASH](Content/bash-terminal.md)<br>
 [Installing Macports](Content/mac-ports.md)<br>
