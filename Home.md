@@ -4,12 +4,11 @@ Suggested text/code editor that does it all, VSCode. Free, large community build
 
 ## Getting Setup
 
-[Install VS Code](Content/vs-code)
-[Install VS Code](Content/vs-code)<br>
-[The Basics of BASH](Content/bash-terminal)<br>
-[Installing Macports](Content/mac-ports)<br>
-[Getting and Using Git](Content/git-tutorial)<br>
-[Installing Python](Content/install-python)<br>
+[Install VS Code](vs-code)<br>
+[The Basics of BASH](bash-terminal)<br>
+[Installing Macports](mac-ports)<br>
+[Getting and Using Git](git-tutorial)<br>
+[Installing Python](install-python)<br>
 
 ## Course Basics
 
